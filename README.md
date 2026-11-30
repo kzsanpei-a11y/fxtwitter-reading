@@ -1,2 +1,7 @@
-# fxtwitter-reading
-FxTwitter（FxEmbed）でXの公開情報を読むスキル（Muse スキル）
+# fxtwitter_reading — FxTwitter（FxEmbed）でXを読むスキル
+
+ユーザーのXアカウント @tudoijp の投稿とプロフィールを、ログインなしで読みやすいテキストとして取得する。あわせて、他の公開アカウントの投稿・個別ポストの読み取りにも使う。読み取り専用であり、投稿・返信・いいね等の書き込みは一切しない。Xへのブラウザログイン試行もしない（ユーザーの決定）。
+
+星野和寿（kzsanpei-a11y）が Muse との作業の中で構築したスキルです。使い方と作法は SKILL.md をご覧ください。
+
+ライセンス： CC BY 4.0（LICENSE ファイル参照）
