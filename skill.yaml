@@ -1,0 +1,5 @@
+name: fxtwitter_reading
+title: fxtwitter_reading
+description: Read public X posts and profiles through FxTwitter (FxEmbed) as plain text, without a browser login.
+category: Work and knowledge
+include_in_prompt: false
